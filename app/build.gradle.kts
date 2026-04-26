@@ -4,11 +4,7 @@ plugins {
 
 android {
     namespace = "com.example.movieapp"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.movieapp"
@@ -42,6 +38,20 @@ dependencies {
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.recyclerview)
+    
+    // Networking & Images
+    implementation(libs.volley)
+    implementation(libs.glide)
+    annotationProcessor(libs.glide.compiler)
+    
+    // Google Play Services
+    implementation(libs.play.services.maps)
+    implementation(libs.play.services.location)
+    implementation(libs.play.services.vision)
+    
+    // Media Player
+    implementation(libs.exoplayer)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
